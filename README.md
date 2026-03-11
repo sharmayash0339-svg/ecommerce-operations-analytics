@@ -53,3 +53,8 @@ JOIN
     order_items_dataset_30000 i ON o.order_id = i.order_id
 JOIN 
     customers_dataset_10000 c ON o.customer_id = c.customer_id;
+
+## The Power BI Dashboard
+![Operations Dashboard](dashboard.png)
+
+
